@@ -1,5 +1,13 @@
 # ParallaxWallpaper
 
+> **Thank you to [@fgcnm455645](https://github.com/fgcnm455645)**, who made the original
+> [ParallaxWallpaper](https://github.com/fgcnm455645/ParallaxWallpaper). This is a fork of that project.
+>
+> Added here: subject cutout with background fill, a position editor, a cutout editor with brush and rescan,
+> and sharper photos. The same changes are offered back to the original project.
+>
+> The original has no licence, so its author keeps all rights to that code. Please ask the author before reusing it elsewhere.
+
 An Android live wallpaper that uses **Depth Anything V2** (ONNX, quantized) to estimate per-pixel depth from any photo, cuts the subject out, fills in the background behind it, and slides the two layers as you tilt the phone (**OpenGL ES**). Everything runs on the device; the app has no internet permission.
 
 ## Architecture
